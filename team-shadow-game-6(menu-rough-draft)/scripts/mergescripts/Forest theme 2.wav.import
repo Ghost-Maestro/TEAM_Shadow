@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dj68gb0i2lsbi"
+path="res://.godot/imported/Forest theme 2.wav-f71f284e1ccc13da07fa03e3f1b3d3b5.sample"
+
+[deps]
+
+source_file="res://scripts/mergescripts/Forest theme 2.wav"
+dest_files=["res://.godot/imported/Forest theme 2.wav-f71f284e1ccc13da07fa03e3f1b3d3b5.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=true
+edit/normalize=true
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=0
+compress/mode=0
