@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://upc5gbotpxfk"]
+
+[ext_resource type="Script" uid="uid://bvbau724cy04w" path="res://scripts/title_screen.gd" id="1_fgkus"]
+
+[node name="TitleScreen" type="Control" unique_id=1397788370]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fgkus")
+starting_scene = "uid://ccpxbegg5q616"
+
+[node name="Background" type="TextureRect" parent="." unique_id=529784224]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="GameTitle" type="Label" parent="." unique_id=1192743480]
+layout_mode = 0
+offset_left = 254.0
+offset_top = 88.0
+offset_right = 383.0
+offset_bottom = 185.0
+theme_override_font_sizes/font_size = 30
+text = "  TEAM
+Shadow"
+
+[node name="StartButton" type="Button" parent="." unique_id=1899312358]
+layout_mode = 0
+offset_left = 246.0
+offset_top = 203.0
+offset_right = 383.0
+offset_bottom = 250.0
+text = "START"

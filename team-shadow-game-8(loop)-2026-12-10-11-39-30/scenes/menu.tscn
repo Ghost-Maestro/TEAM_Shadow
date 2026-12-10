@@ -1,0 +1,106 @@
+[gd_scene format=3 uid="uid://cio7etwab3ehe"]
+
+[ext_resource type="Script" uid="uid://c0qqid20tcwca" path="res://scripts/game_menu.gd" id="1_4ytvr"]
+[ext_resource type="Texture2D" uid="uid://cdtqcpdwkj1ck" path="res://sprite/Captura de tela 2026-11-19 113448.png" id="1_vjb58"]
+[ext_resource type="Texture2D" uid="uid://b2qiqyspf1o8g" path="res://sprite/Captura de tela 2026-11-19 113903.png" id="2_con2f"]
+[ext_resource type="Texture2D" uid="uid://d1vfpeo0p2kpg" path="res://sprite/Captura de tela 2026-11-19 113857.png" id="3_g3eks"]
+[ext_resource type="Texture2D" uid="uid://calkjmluwm0y1" path="res://sprite/Captura de tela 2026-11-19 113907.png" id="4_v86rl"]
+
+[node name="GameMenu" type="CanvasLayer" unique_id=1306995176]
+script = ExtResource("1_4ytvr")
+stats_texture = ExtResource("2_con2f")
+items_texture = ExtResource("3_g3eks")
+map_texture = ExtResource("4_v86rl")
+
+[node name="MenuUI" type="Control" parent="." unique_id=1241359052]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="ColorRect" parent="MenuUI" unique_id=1342227758]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.05882353, 0.105882354, 0.18431373, 1)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MenuUI" unique_id=1892747735]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 15
+
+[node name="LeftPanel" type="VBoxContainer" parent="MenuUI/HBoxContainer" unique_id=97057738]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme_override_constants/separation = 50
+
+[node name="StatsButton" type="Button" parent="MenuUI/HBoxContainer/LeftPanel" unique_id=1023516229]
+custom_minimum_size = Vector2(150, 60)
+layout_mode = 2
+
+[node name="StatsIcon" type="TextureRect" parent="MenuUI/HBoxContainer/LeftPanel/StatsButton" unique_id=1118988410]
+custom_minimum_size = Vector2(150, 60)
+layout_mode = 0
+offset_left = 27.0
+offset_right = 177.0
+offset_bottom = 60.0
+texture = ExtResource("2_con2f")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ItemsButton" type="Button" parent="MenuUI/HBoxContainer/LeftPanel" unique_id=586142953]
+custom_minimum_size = Vector2(150, 60)
+layout_mode = 2
+
+[node name="ItemsIcon" type="TextureRect" parent="MenuUI/HBoxContainer/LeftPanel/ItemsButton" unique_id=1703265863]
+custom_minimum_size = Vector2(150, 60)
+layout_mode = 0
+offset_left = 26.0
+offset_top = -5.0
+offset_right = 176.0
+offset_bottom = 55.0
+texture = ExtResource("3_g3eks")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="MapButton" type="Button" parent="MenuUI/HBoxContainer/LeftPanel" unique_id=2082890100]
+custom_minimum_size = Vector2(150, 60)
+layout_mode = 2
+
+[node name="MapIcon" type="TextureRect" parent="MenuUI/HBoxContainer/LeftPanel/MapButton" unique_id=1898237917]
+custom_minimum_size = Vector2(150, 60)
+layout_mode = 0
+offset_left = 30.0
+offset_top = 2.0
+offset_right = 180.0
+offset_bottom = 62.0
+texture = ExtResource("4_v86rl")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="RightPanel" type="VBoxContainer" parent="MenuUI/HBoxContainer" unique_id=1734869921]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="WorldMap" type="TextureRect" parent="MenuUI/HBoxContainer/RightPanel" unique_id=1661007041]
+layout_mode = 2
+size_flags_vertical = 3
+texture = ExtResource("1_vjb58")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ContentDisplay" type="TextureRect" parent="MenuUI/HBoxContainer/RightPanel" unique_id=35152600]
+layout_mode = 2
+size_flags_vertical = 3
+texture = ExtResource("2_con2f")
+expand_mode = 1
+stretch_mode = 5
